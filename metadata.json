@@ -1,0 +1,7 @@
+{
+  "name": "Islamic Montessori Teacher Training",
+  "description": "An AI-powered teacher training platform for Islamic Montessori educators, featuring Tajweed analysis and module tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
